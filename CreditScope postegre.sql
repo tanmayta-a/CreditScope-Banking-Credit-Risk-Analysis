@@ -38,7 +38,7 @@ SELECT
 FROM credit_risk;
 
 
---What is the overall size and default risk of the bank's loan portfolio?
+--Query-1:What is the overall size and default risk of the bank's loan portfolio?
 
 SELECT
 	COUNT(*) AS TOTAL_LOANS,
