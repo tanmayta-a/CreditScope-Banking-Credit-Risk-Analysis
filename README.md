@@ -99,17 +99,23 @@ The project includes three interactive analytical pages:
 - Default distribution across loan grades.
 - Loan intent and home ownership analysis.
 - Key portfolio-level business insights.
+- 
+![Executive Overview](Dashboard_Screenshots/Executive_Overview.png)
 
 **Page 2 – Borrower Analysis**
 - Default patterns across income categories.
 - Employment-length-based risk analysis.
 - Borrower segmentation and risk comparisons.
 
+![Borrower Analysis](Dashboard_Screenshots/Borrower_Analysis.png)
+
 **Page 3 – Financial Exposure**
 - Total and defaulted loan amounts.
 - Defaulted amount percentage.
 - Loan-grade-wise financial exposure.
 - Average loan amount and interest-rate comparisons.
+  
+![Financial Exposure](Dashboard_Screenshots/Financial_Exposure.png)
 
 ## Skills Demonstrated
 
