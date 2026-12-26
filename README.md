@@ -31,6 +31,8 @@ Loan defaults create financial risks for lending institutions. Banks need to und
 | PostgreSQL | Database management, data storage and validation |
 | SQL | Data extraction, transformation and analytical queries |
 | Power BI | DAX measures, KPI development and interactive dashboards |
+| Python | Data analysis, validation and visualization |
+| Pandas & Matplotlib | Data manipulation, statistical analysis and visualization |
 
 ## Analytical Workflow
 
@@ -69,6 +71,16 @@ Loan defaults create financial risks for lending institutions. Banks need to und
 - Created interactive visualizations and analytical comparisons.
 - Designed a three-page dashboard for portfolio, borrower, and financial exposure analysis.
 - Presented findings through business insights and risk indicators.
+
+**6. Python-Based Analysis & Validation**
+- Used Python and Pandas for dataset inspection and validation.
+- Analyzed missing values, duplicate records, descriptive statistics, and potential outliers.
+- Recalculated overall default rates and validated SQL findings across loan grades.
+- Analyzed default patterns across borrower income categories and loan purposes.
+- Created three visualizations using Matplotlib to communicate credit risk patterns.
+- Cross-validated Python results against the existing PostgreSQL analysis.
+
+  Python Notebook: CreditScope Python Analysis
 
 ## Dataset Overview
 
